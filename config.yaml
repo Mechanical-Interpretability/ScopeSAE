@@ -1,0 +1,27 @@
+# Shared by download.py and main.py. CLI arguments override these values.
+model: ScopeSAE  # ScopeSAE, TopK, RouteSAE, ReLU, Gated, ActivationPatching
+language_model: llama1b  # llama1b, qwen05b, qwen7b, llama8b
+dataset: openwebtext2  # openwebtext2, openwebtext, fineweb
+model_path: null  # existing Transformers directory, otherwise use the HF cache
+data_path: null   # existing directory containing train/ and eval/
+checkpoint_path: null
+output_dir: .
+full_dataset: false
+
+device: cuda:0
+seed: 42
+batch_size: null  # 16 for 0.5B/1B, 8 for 7B/8B
+max_length: 512
+k: 64
+learning_rate: 0.0005
+train_tokens: 100000000
+eval_tokens: 10000000
+infer_k: null
+
+selection_mode: base  # base or top3lcb
+label_source: ground_truth  # ground_truth or model_argmax
+
+threshold: 15.0
+context_max_length: 64
+context_max_per_token: 2
+context_min_lines: 4
