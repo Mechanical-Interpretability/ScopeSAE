@@ -32,7 +32,7 @@
 - Python 3.10 or 3.11
 - CUDA-capable GPU
 - PyTorch 2.6 or higher
-- Hugging Face access to [Llama-3.2-1B-Instruct](https://huggingface.co/meta-llama/Llama-3.2-1B-Instruct) (log in with `huggingface-cli login`)
+- Hugging Face access to [Llama-3.2-1B-Instruct](https://huggingface.co/meta-llama/Llama-3.2-1B-Instruct)
 
 ### Step 1: Clone the Repository
 
