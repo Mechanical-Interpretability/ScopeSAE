@@ -143,8 +143,6 @@ python -m experiments.clamp.generate --checkpoint_path SAE_models/your_model.pt 
 python -m experiments.clamp.side_effects --checkpoint_path SAE_models/your_model.pt --discovery_path results/discovery/clamp/feature_discovery.json --run_name effects
 ```
 
-Side effects are reported as PPL ratio, mean absolute entropy change, final-layer cosine similarity, and top-1 preservation rate in `results/effects/clamp/side_effects.json`.
-
 ## Citation
 
 If you find ScopeSAE useful in your research, please cite:
